@@ -1,116 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Online World</title>
+<style>
+:root { --navy:#14213d; --gold:#fca311; --light:#f5f7fb; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial,sans-serif; line-height:1.6; color:#202633; background:var(--light); }
+header { background:linear-gradient(135deg,#14213d,#243b64); color:white; text-align:center; padding:42px 18px; }
+header h1 { margin:0; font-size:clamp(2rem,5vw,3rem); }
+header p { margin:8px 0 0; }
+nav { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; padding:14px; background:white; position:sticky; top:0; }
+nav a { color:var(--navy); text-decoration:none; font-weight:bold; padding:7px 10px; }
+main { max-width:1050px; margin:auto; padding:20px; }
+section { background:white; padding:25px; margin:20px 0; border-radius:14px; box-shadow:0 3px 15px #15213d12; }
+h2 { color:var(--navy); margin-top:0; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; }
+.product { border:1px solid #e3e7ef; border-radius:10px; padding:16px; text-align:center; }
+.product h3 { font-size:1rem; }
+.button { display:inline-block; background:var(--gold); color:#14213d; text-decoration:none; font-weight:bold; padding:10px 15px; border-radius:8px; }
+.button.dark { background:var(--navy); color:white; margin:5px; }
+footer { text-align:center; padding:25px; background:var(--navy); color:white; }
+</style>
+</head>
+<body>
+<header>
+<h1>My Online World</h1>
+<p>Learn • Grow • Believe • Succeed</p>
+</header>
 
-<section id="amazon-products">
-  <style>
-    #amazon-products {
-      padding: 30px 15px;
-      font-family: Arial, sans-serif;
-      text-align: center;
-    }
-    #amazon-products h2 {
-      font-size: 28px;
-      margin-bottom: 10px;
-    }
-    #amazon-products .intro {
-      margin-bottom: 25px;
-      color: #666;
-    }
-    #amazon-products .product-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-      gap: 15px;
-      max-width: 1100px;
-      margin: auto;
-    }
-    #amazon-products .product-card {
-      border: 1px solid #ddd;
-      border-radius: 12px;
-      padding: 20px 10px;
-      background: #fff;
-      box-shadow: 0 3px 10px rgba(0,0,0,.07);
-    }
-    #amazon-products .product-card h3 {
-      font-size: 16px;
-      color: #222;
-    }
-    #amazon-products .shop-button {
-      display: inline-block;
-      background: #f0a500;
-      color: #111;
-      padding: 11px 18px;
-      border-radius: 7px;
-      text-decoration: none;
-      font-weight: bold;
-      margin-top: 10px;
-    }
-    #amazon-products .shop-button:hover {
-      background: #ffbd24;
-    }
-    #amazon-products .disclosure {
-      font-size: 12px;
-      color: #666;
-      margin-top: 25px;
-    }
-  </style>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#faith">Bible &amp; Faith</a>
+<a href="#shop">Products</a>
+<a href="#contact">Contact</a>
+</nav>
 
-  <h2>Our Amazon Store</h2>
-  <p class="intro">Discover our selected products and shop your favorites!</p>
-
-  <div class="product-grid">
-
-    <div class="product-card"><h3>Product 1</h3><a class="shop-button" href="https://link.amazon/B0eLh0mbT" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 2</h3><a class="shop-button" href="https://link.amazon/B03cAPDsF" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 3</h3><a class="shop-button" href="https://link.amazon/B0fPtM10V" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 4</h3><a class="shop-button" href="https://link.amazon/B06LWwUUW" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 5</h3><a class="shop-button" href="https://link.amazon/B0g8TV83g" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 6</h3><a class="shop-button" href="https://link.amazon/B00u1aWIn" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 7</h3><a class="shop-button" href="https://link.amazon/B0dz7iHvA" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 8</h3><a class="shop-button" href="https://link.amazon/B0hkmUTaP" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 9</h3><a class="shop-button" href="https://link.amazon/B068xU56M" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 10</h3><a class="shop-button" href="https://link.amazon/B069uox8g" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 11</h3><a class="shop-button" href="https://link.amazon/B03WhcFIq" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 12</h3><a class="shop-button" href="https://link.amazon/B0fQ7hrkf" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 13</h3><a class="shop-button" href="https://link.amazon/B04vrVYqh" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 14</h3><a class="shop-button" href="https://link.amazon/B0iWehZvI" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 15</h3><a class="shop-button" href="https://link.amazon/B0bHsq3Mt" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 16</h3><a class="shop-button" href="https://link.amazon/B00I7nwqt" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 17</h3><a class="shop-button" href="https://link.amazon/B051Tpj0g" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 18</h3><a class="shop-button" href="https://link.amazon/B0gkPiLzZ" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 19</h3><a class="shop-button" href="https://link.amazon/B01vuUWLc" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 20</h3><a class="shop-button" href="https://link.amazon/B0jkLqphN" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 21</h3><a class="shop-button" href="https://link.amazon/B02zvTyns" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 22</h3><a class="shop-button" href="https://link.amazon/B02yO4HxI" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 23</h3><a class="shop-button" href="https://link.amazon/B05WwuKKy" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 24</h3><a class="shop-button" href="https://link.amazon/B09A4dUgc" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 25</h3><a class="shop-button" href="https://link.amazon/B0g0Bl0nn" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 26</h3><a class="shop-button" href="https://link.amazon/B02HYSuMX" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 27</h3><a class="shop-button" href="https://link.amazon/B07ntnuQ1" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 28</h3><a class="shop-button" href="https://link.amazon/A02Wo6sTM" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 29</h3><a class="shop-button" href="https://link.amazon/B075Tv9Hp" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 30</h3><a class="shop-button" href="https://link.amazon/B03hUt1k6" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 31</h3><a class="shop-button" href="https://link.amazon/B0dZhZnbx" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 32</h3><a class="shop-button" href="https://link.amazon/B05jozRT2" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 33</h3><a class="shop-button" href="https://link.amazon/B07aYsY1L" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 34</h3><a class="shop-button" href="https://link.amazon/B0dXUOsHr" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 35</h3><a class="shop-button" href="https://link.amazon/B0btO1q0C" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 36</h3><a class="shop-button" href="https://link.amazon/B054Nz92W" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 37</h3><a class="shop-button" href="https://link.amazon/B05YSd7YL" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 38</h3><a class="shop-button" href="https://link.amazon/B0hpkeNyg" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 39</h3><a class="shop-button" href="https://link.amazon/B0hgahsW0" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 40</h3><a class="shop-button" href="https://link.amazon/B0gsL9LHM" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 41</h3><a class="shop-button" href="https://link.amazon/B06Fyeqr2" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 42</h3><a class="shop-button" href="https://link.amazon/B06ERppMk" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 43</h3><a class="shop-button" href="https://link.amazon/B0cQTu3xx" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 44</h3><a class="shop-button" href="https://link.amazon/B0bGbkgqP" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 45</h3><a class="shop-button" href="https://link.amazon/B0aebYK5R" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 46</h3><a class="shop-button" href="https://link.amazon/B09V4AIac" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 47</h3><a class="shop-button" href="https://link.amazon/B0d3W4NsH" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 48</h3><a class="shop-button" href="https://link.amazon/B0eQE0Mv3" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 49</h3><a class="shop-button" href="https://link.amazon/B09G8DjLn" target="_blank" rel="noopener">Shop Now</a></div>
-    <div class="product-card"><h3>Product 50</h3><a class="shop-button" href="https://link.amazon/A0dR9sMrh" target="_blank" rel="noopener">Shop Now</a></div>
-
-  </div>
-
-  <p class="disclosure">
-    As an Amazon Associate, I earn from qualifying purchases.
-  </p>
+<main>
+<section id="home">
+<h2>Welcome to My Online World</h2>
+<p>A place to learn, discover useful products, grow, and find inspiration.</p>
+<a class="button dark" href="#shop">Explore Products</a>
 </section>
+
+<section id="about">
+<h2>About</h2>
+<p>Welcome! My Online World brings together learning, inspiration, useful resources, and online stores in one place.</p>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<p>Keep learning, developing new skills, and discovering opportunities to grow.</p>
+</section>
+
+<section id="faith">
+<h2>Bible &amp; Faith</h2>
+<p>Words of faith, hope, prayer, and encouragement to inspire your daily life.</p>
+</section>
+
+<section id="shop">
+<h2>Amazon Affiliate Products</h2>
+<p>Explore the products below. Select a button to view the item on Amazon.</p>
+<div class="grid">
+
+<article class="product"><h3>Amazon Product 1</h3><a class="button" href="https://link.amazon/B0iM1PShx" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 2</h3><a class="button" href="https://link.amazon/B08ykg1PI" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 3</h3><a class="button" href="https://link.amazon/B0cHnx48E" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 4</h3><a class="button" href="https://link.amazon/B00O7I7TP" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 5</h3><a class="button" href="https://link.amazon/B0c69Zvsq" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 6</h3><a class="button" href="https://link.amazon/B00cjixS3" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 7</h3><a class="button" href="https://link.amazon/B086isoVH" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 8</h3><a class="button" href="https://link.amazon/B0f6y64OM" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 9</h3><a class="button" href="https://link.amazon/B0aXhZ7tv" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 10</h3><a class="button" href="https://link.amazon/B0eLh0mbT" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 11</h3><a class="button" href="https://link.amazon/B03cAPDsF" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 12</h3><a class="button" href="https://link.amazon/B0fPtM10V" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 13</h3><a class="button" href="https://link.amazon/B06LWwUUW" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 14</h3><a class="button" href="https://link.amazon/B0g8TV83g" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 15</h3><a class="button" href="https://link.amazon/B00u1aWIn" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 16</h3><a class="button" href="https://link.amazon/B0dz7iHvA" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 17</h3><a class="button" href="https://link.amazon/B0hkmUTaP" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 18</h3><a class="button" href="https://link.amazon/B068xU56M" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 19</h3><a class="button" href="https://link.amazon/B069uox8g" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 20</h3><a class="button" href="https://link.amazon/B03WhcFIq" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 21</h3><a class="button" href="https://link.amazon/B0fQ7hrkf" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 22</h3><a class="button" href="https://link.amazon/B04vrVYqh" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 23</h3><a class="button" href="https://link.amazon/B0iWehZvI" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 24</h3><a class="button" href="https://link.amazon/B0bHsq3Mt" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 25</h3><a class="button" href="https://link.amazon/B00I7nwqt" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 26</h3><a class="button" href="https://link.amazon/B051Tpj0g" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 27</h3><a class="button" href="https://link.amazon/B0gkPiLzZ" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 28</h3><a class="button" href="https://link.amazon/B01vuUWLc" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 29</h3><a class="button" href="https://link.amazon/B0jkLqphN" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 30</h3><a class="button" href="https://link.amazon/B02zvTyns" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 31</h3><a class="button" href="https://link.amazon/B02yO4HxI" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 32</h3><a class="button" href="https://link.amazon/B05WwuKKy" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 33</h3><a class="button" href="https://link.amazon/B09A4dUgc" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 34</h3><a class="button" href="https://link.amazon/B0g0Bl0nn" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 35</h3><a class="button" href="https://link.amazon/B02HYSuMX" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 36</h3><a class="button" href="https://link.amazon/B07ntnuQ1" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 37</h3><a class="button" href="https://link.amazon/A02Wo6sTM" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 38</h3><a class="button" href="https://link.amazon/B075Tv9Hp" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 39</h3><a class="button" href="https://link.amazon/B03hUt1k6" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 40</h3><a class="button" href="https://link.amazon/B0dZhZnbx" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 41</h3><a class="button" href="https://link.amazon/B05jozRT2" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 42</h3><a class="button" href="https://link.amazon/B07aYsY1L" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 43</h3><a class="button" href="https://link.amazon/B0dXUOsHr" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 44</h3><a class="button" href="https://link.amazon/B0btO1q0C" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 45</h3><a class="button" href="https://link.amazon/B054Nz92W" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 46</h3><a class="button" href="https://link.amazon/B05YSd7YL" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 47</h3><a class="button" href="https://link.amazon/B0hpkeNyg" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 48</h3><a class="button" href="https://link.amazon/B0hgahsW0" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 49</h3><a class="button" href="https://link.amazon/B0gsL9LHM" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 50</h3><a class="button" href="https://link.amazon/B06Fyeqr2" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 51</h3><a class="button" href="https://link.amazon/B06ERppMk" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 52</h3><a class="button" href="https://link.amazon/B0cQTu3xx" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 53</h3><a class="button" href="https://link.amazon/B0bGbkgqP" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 54</h3><a class="button" href="https://link.amazon/B0aebYK5R" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 55</h3><a class="button" href="https://link.amazon/B09V4AIac" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 56</h3><a class="button" href="https://link.amazon/B0d3W4NsH" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 57</h3><a class="button" href="https://link.amazon/B0eQE0Mv3" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 58</h3><a class="button" href="https://link.amazon/B09G8DjLn" target="_blank">View on Amazon</a></article>
+<article class="product"><h3>Amazon Product 59</h3><a class="button" href="https://link.amazon/A0dR9sMrh" target="_blank">View on Amazon</a></article>
+
+</div>
+<p><small>Disclosure: As an Amazon Associate, I may earn from qualifying purchases.</small></p>
+<h2>My Stores</h2>
+<a class="button dark" href="https://www.ebay.com/usr/graceshopestore" target="_blank">Visit My eBay Store</a>
+<a class="button dark" href="https://882576358701.gumroad.com/" target="_blank">Visit My Gumroad Store</a>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: <a href="mailto:jeangugujan@gmail.com">jeangugujan@gmail.com</a></p>
+</section>
+</main>
+<footer>© 2026 My Online World</footer>
+</body>
+</html>
