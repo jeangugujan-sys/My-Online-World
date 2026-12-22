@@ -1,215 +1,116 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Online World</title>
-<style>
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f5f6fc;
-  color: #202943;
-  line-height: 1.6;
-}
-header {
-  background: #17213b;
-  color: white;
-  padding: 25px;
-  text-align: center;
-}
-nav {
-  background: #26365d;
-  padding: 15px;
-  text-align: center;
-}
-nav a {
-  color: white;
-  margin: 8px;
-  text-decoration: none;
-  display: inline-block;
-}
-.hero {
-  padding: 70px 20px;
-  text-align: center;
-  background: linear-gradient(120deg,#283e75,#8062bd);
-  color: white;
-}
-.hero h1 { font-size: 38px; }
-.btn {
-  display: inline-block;
-  background: #f0bd63;
-  color: #202943;
-  padding: 12px 20px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  margin: 8px 0;
-}
-section {
-  padding: 40px 20px;
-  max-width: 1000px;
-  margin: auto;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 20px;
-}
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 14px;
-  box-shadow: 0 3px 15px #0001;
-}
-footer {
-  text-align: center;
-  background: #17213b;
-  color: white;
-  padding: 25px;
-}
-</style>
-</head>
-<body>
+<section id="amazon-products">
+  <style>
+    #amazon-products {
+      padding: 30px 15px;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    #amazon-products h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+    #amazon-products .intro {
+      margin-bottom: 25px;
+      color: #666;
+    }
+    #amazon-products .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 15px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    #amazon-products .product-card {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 20px 10px;
+      background: #fff;
+      box-shadow: 0 3px 10px rgba(0,0,0,.07);
+    }
+    #amazon-products .product-card h3 {
+      font-size: 16px;
+      color: #222;
+    }
+    #amazon-products .shop-button {
+      display: inline-block;
+      background: #f0a500;
+      color: #111;
+      padding: 11px 18px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    #amazon-products .shop-button:hover {
+      background: #ffbd24;
+    }
+    #amazon-products .disclosure {
+      font-size: 12px;
+      color: #666;
+      margin-top: 25px;
+    }
+  </style>
 
-<header>
-<h2>My Online World</h2>
-<p>Learn • Grow • Believe • Succeed</p>
-</header>
+  <h2>Our Amazon Store</h2>
+  <p class="intro">Discover our selected products and shop your favorites!</p>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#education">Education</a>
-<a href="#bible">Bible</a>
-<a href="#shop">Products</a>
-<a href="#contact">Contact</a>
-</nav>
+  <div class="product-grid">
 
-<div class="hero" id="home">
-<h1>Welcome to My Online World!</h1>
-<p>Discover education, faith, inspiration and online opportunities.</p>
-<a class="btn" href="#shop">Explore Now</a>
-</div>
+    <div class="product-card"><h3>Product 1</h3><a class="shop-button" href="https://link.amazon/B0eLh0mbT" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 2</h3><a class="shop-button" href="https://link.amazon/B03cAPDsF" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 3</h3><a class="shop-button" href="https://link.amazon/B0fPtM10V" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 4</h3><a class="shop-button" href="https://link.amazon/B06LWwUUW" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 5</h3><a class="shop-button" href="https://link.amazon/B0g8TV83g" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 6</h3><a class="shop-button" href="https://link.amazon/B00u1aWIn" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 7</h3><a class="shop-button" href="https://link.amazon/B0dz7iHvA" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 8</h3><a class="shop-button" href="https://link.amazon/B0hkmUTaP" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 9</h3><a class="shop-button" href="https://link.amazon/B068xU56M" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 10</h3><a class="shop-button" href="https://link.amazon/B069uox8g" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 11</h3><a class="shop-button" href="https://link.amazon/B03WhcFIq" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 12</h3><a class="shop-button" href="https://link.amazon/B0fQ7hrkf" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 13</h3><a class="shop-button" href="https://link.amazon/B04vrVYqh" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 14</h3><a class="shop-button" href="https://link.amazon/B0iWehZvI" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 15</h3><a class="shop-button" href="https://link.amazon/B0bHsq3Mt" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 16</h3><a class="shop-button" href="https://link.amazon/B00I7nwqt" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 17</h3><a class="shop-button" href="https://link.amazon/B051Tpj0g" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 18</h3><a class="shop-button" href="https://link.amazon/B0gkPiLzZ" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 19</h3><a class="shop-button" href="https://link.amazon/B01vuUWLc" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 20</h3><a class="shop-button" href="https://link.amazon/B0jkLqphN" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 21</h3><a class="shop-button" href="https://link.amazon/B02zvTyns" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 22</h3><a class="shop-button" href="https://link.amazon/B02yO4HxI" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 23</h3><a class="shop-button" href="https://link.amazon/B05WwuKKy" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 24</h3><a class="shop-button" href="https://link.amazon/B09A4dUgc" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 25</h3><a class="shop-button" href="https://link.amazon/B0g0Bl0nn" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 26</h3><a class="shop-button" href="https://link.amazon/B02HYSuMX" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 27</h3><a class="shop-button" href="https://link.amazon/B07ntnuQ1" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 28</h3><a class="shop-button" href="https://link.amazon/A02Wo6sTM" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 29</h3><a class="shop-button" href="https://link.amazon/B075Tv9Hp" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 30</h3><a class="shop-button" href="https://link.amazon/B03hUt1k6" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 31</h3><a class="shop-button" href="https://link.amazon/B0dZhZnbx" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 32</h3><a class="shop-button" href="https://link.amazon/B05jozRT2" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 33</h3><a class="shop-button" href="https://link.amazon/B07aYsY1L" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 34</h3><a class="shop-button" href="https://link.amazon/B0dXUOsHr" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 35</h3><a class="shop-button" href="https://link.amazon/B0btO1q0C" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 36</h3><a class="shop-button" href="https://link.amazon/B054Nz92W" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 37</h3><a class="shop-button" href="https://link.amazon/B05YSd7YL" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 38</h3><a class="shop-button" href="https://link.amazon/B0hpkeNyg" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 39</h3><a class="shop-button" href="https://link.amazon/B0hgahsW0" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 40</h3><a class="shop-button" href="https://link.amazon/B0gsL9LHM" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 41</h3><a class="shop-button" href="https://link.amazon/B06Fyeqr2" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 42</h3><a class="shop-button" href="https://link.amazon/B06ERppMk" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 43</h3><a class="shop-button" href="https://link.amazon/B0cQTu3xx" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 44</h3><a class="shop-button" href="https://link.amazon/B0bGbkgqP" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 45</h3><a class="shop-button" href="https://link.amazon/B0aebYK5R" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 46</h3><a class="shop-button" href="https://link.amazon/B09V4AIac" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 47</h3><a class="shop-button" href="https://link.amazon/B0d3W4NsH" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 48</h3><a class="shop-button" href="https://link.amazon/B0eQE0Mv3" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 49</h3><a class="shop-button" href="https://link.amazon/B09G8DjLn" target="_blank" rel="noopener">Shop Now</a></div>
+    <div class="product-card"><h3>Product 50</h3><a class="shop-button" href="https://link.amazon/A0dR9sMrh" target="_blank" rel="noopener">Shop Now</a></div>
 
-<section id="about">
-<h2>About My Online World</h2>
-<p>Welcome! This is a place for learning, inspiration, faith, personal growth and discovering useful online resources from anywhere in the world.</p>
+  </div>
+
+  <p class="disclosure">
+    As an Amazon Associate, I earn from qualifying purchases.
+  </p>
 </section>
-
-<section id="education">
-<h2>Education</h2>
-<div class="cards">
-<div class="card">
-<h3>Learning</h3>
-<p>Discover knowledge and educational resources.</p>
-</div>
-<div class="card">
-<h3>Personal Growth</h3>
-<p>Learn new skills and develop your potential.</p>
-</div>
-</div>
-</section>
-
-<section id="bible">
-<h2>Bible & Faith</h2>
-<div class="card">
-<h3>Faith and Inspiration</h3>
-<p>Be encouraged by God's Word and daily biblical inspiration.</p>
-<p>"With God all things are possible." – Matthew 19:26</p>
-</div>
-</section>
-
-<section id="shop">
-<h2>Products & Online Stores</h2>
-<div class="cards">
-
-<div class="card">
-<h3>Amazon Affiliate Product</h3>
-<p>Discover my recommended Amazon product.</p>
-<a class="btn" href="https://link.amazon/B0iM1PShx" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-<p><small>As an Amazon Associate, I earn from qualifying purchases.</small></p>
-</div>
-  
-<!-- AMAZON AFFILIATE PRODUCTS -->
-<div class="cards">
-
-  <div class="card">
-    <h3>Amazon Product 1</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B0cHnx48E" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 2</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B00O7I7TP" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 3</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B0c69Zvsq" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 4</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B00cjixS3" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 5</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B086isoVH" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 6</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B0f6y64OM" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-  <div class="card">
-    <h3>Amazon Product 7</h3>
-    <p>Discover this recommended product.</p>
-    <a class="btn" href="https://link.amazon/B0aXhZ7tv" target="_blank" rel="noopener noreferrer">View on Amazon</a>
-  </div>
-
-</div>
-
-<p><small>As an Amazon Associate, I earn from qualifying purchases.</small></p>
-
-
-<div class="card">
-<h3>My eBay Store</h3>
-<p>Visit my eBay store and explore available items.</p>
-<a class="btn" href="https://www.ebay.com/usr/graceshopestore" target="_blank" rel="noopener noreferrer">Visit My eBay Store</a>
-</div>
-
-<div class="card">
-<h3>My Digital Products</h3>
-<p>Discover my ebooks, planners and digital resources.</p>
-<a class="btn" href="https://882576358701.gumroad.com/" target="_blank" rel="noopener noreferrer">Visit My Gumroad Store</a>
-</div>
-
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact Me</h2>
-<p>Have a question or business opportunity?</p>
-<a class="btn" href="mailto:jeangugujan@gmail.com">Send Me an Email</a>
-</section>
-
-<footer>
-<p>© 2026 My Online World. All Rights Reserved.</p>
-<p>Learn, Grow and Stay Inspired!</p>
-</footer>
-
-</body>
-</html>
-
-
